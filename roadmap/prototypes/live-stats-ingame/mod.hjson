@@ -1,0 +1,7 @@
+name: "live-stats"
+displayName: "Mindustry SCADA"
+author: "Sid"
+description: "In-game factory monitor plus a Ladder PLC logic block: problem overlay with andon flashing, HUD issue list, and a dashboard with issues, production flowchart, tables and trends. Can also export live/status.json for the web dashboard (off by default)."
+version: "2.0"
+minGameVersion: 146
+hidden: false

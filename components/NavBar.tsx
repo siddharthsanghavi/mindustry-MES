@@ -23,6 +23,7 @@ export default function NavBar() {
         {Object.entries({
           "/": "Factory",
           "/visualize": "Visualize",
+          "/live": "Live",
           "/settings": "Settings",
           "/about": "About",
         }).map(([href, name]) => (

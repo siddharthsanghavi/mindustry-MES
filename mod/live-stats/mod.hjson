@@ -1,0 +1,7 @@
+name: "live-stats"
+displayName: "Live Stats Exporter"
+author: "Sid"
+description: "Writes live factory status (building states, power grids, core items) to live/status.json every second for the external bottleneck dashboard."
+version: "1.0"
+minGameVersion: 146
+hidden: true

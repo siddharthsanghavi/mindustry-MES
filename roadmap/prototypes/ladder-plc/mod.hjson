@@ -1,0 +1,7 @@
+name: "ladder-plc"
+displayName: "Ladder PLC"
+author: "you"
+description: "Adds a Ladder PLC logic block: program linked buildings with relay ladder logic (XIC, XIO, OTE, OTL/OTU, TON, TOF, CTU, RES, ONS, branches, compares) and watch rungs energize live."
+version: "1.0"
+minGameVersion: 146
+hidden: false
