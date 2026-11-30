@@ -1,5 +1,5 @@
 @echo off
-rem Mindustry Live MES - standalone window (production build, low RAM)
+rem Mindustry SCADA Live view - standalone window (production build, low RAM)
 cd /d "%~dp0"
 set PORT=3737
 

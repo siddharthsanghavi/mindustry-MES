@@ -57,9 +57,11 @@ Produces `dist/MindustrySCADA-<version>-portable.exe`, a single self-contained e
    ```bash
    npm start
    ```
-## Live MES (fork additions)
+## Live view (fork additions)
 
 Live monitoring of a running Mindustry game: a mod streams factory state out once a second, and the **Live** tab shows the production flow, map, and trends with bottlenecks marked.
+
+The Live tab reads the game's files through API routes, so it needs the Next.js server (`npm run dev`, `start-live.bat` or `live-app.bat`). The portable exe is a static build without those routes, so its Live tab shows no game data.
 
 - `mod/live-stats/`: Mindustry JS mod (tested on 160.7). Copy it into Mindustry's `mods` folder (Steam: `steamapps/common/Mindustry/saves/mods`) and restart the game. It writes `saves/live/status.json` (1 Hz, including tank/container fill), `map.png` (every 60s) and `history/<sector>.ndjson` (one line per 10s).
 - `roadmap/`: planned in-game SCADA dashboard and Ladder PLC block (not shipped; see `roadmap/ROADMAP.md`).

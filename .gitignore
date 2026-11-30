@@ -43,3 +43,6 @@ yarn-error.log*
 next-env.d.ts
 
 /dist
+
+# parked API routes during the static exe build
+/.api-parked

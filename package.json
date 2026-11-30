@@ -14,7 +14,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "build:static": "cross-env ELECTRON_BUILD=1 next build",
+    "build:static": "node scripts/build-static.mjs",
     "electron": "electron .",
     "dist:exe": "npm run build:static && electron-builder --win portable"
   },
