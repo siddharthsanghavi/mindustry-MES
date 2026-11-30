@@ -14,7 +14,7 @@ export default function Header() {
       <Link href="/" className="flex gap-2 items-center w-max">
         <Image src="/favicon.ico" width={28} height={28} alt={"Icon"} />
         <div className="whitespace-nowrap overflow-auto scroll-hidden">
-          <b>Mindustry Calculator</b>
+          <b>Mindustry SCADA</b>
         </div>
       </Link>
       <div
