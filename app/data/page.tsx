@@ -29,7 +29,7 @@ export default function Data() {
     <main className="p-1">
       <Link
         className="text-primary"
-        href={"https://github.com/Duyrep/mindustry-calculator"}
+        href={"https://github.com/siddharthsanghavi/mindustry-MES/tree/main/public/data"}
       >
         File
       </Link>

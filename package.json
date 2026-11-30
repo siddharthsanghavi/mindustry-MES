@@ -1,6 +1,13 @@
 {
-  "name": "mindustry-calculator-core",
+  "name": "mindustry-scada",
   "version": "0.1.0",
+  "description": "Production calculator and flowchart planner for Mindustry (Serpulo & Erekir): exact building ratios, power generation, belts, boosters and ground affinities.",
+  "license": "UNLICENSED",
+  "author": "Duyrep (original), Turboi (fork)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siddharthsanghavi/mindustry-MES.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
@@ -45,8 +52,8 @@
   },
   "main": "electron/main.js",
   "build": {
-    "appId": "com.mindustry.mes",
-    "productName": "Mindustry MES",
+    "appId": "com.mindustry.scada",
+    "productName": "Mindustry SCADA",
     "directories": {
       "output": "dist"
     },
@@ -60,7 +67,7 @@
       "target": "portable"
     },
     "portable": {
-      "artifactName": "MindustryMES-${version}-portable.exe"
+      "artifactName": "MindustrySCADA-${version}-portable.exe"
     },
     "npmRebuild": false
   }

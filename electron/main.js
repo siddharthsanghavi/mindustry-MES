@@ -1,4 +1,4 @@
-// Electron entry: serves the static Next.js export (out/) over a local HTTP
+// Mindustry SCADA desktop app. Electron entry: serves the static Next.js export (out/) over a local HTTP
 // server so absolute asset paths like /_next/... and /data/... resolve.
 const { app, BrowserWindow, shell } = require("electron");
 const http = require("http");

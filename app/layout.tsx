@@ -8,29 +8,31 @@ import {
 } from "@/context";
 
 export const metadata: Metadata = {
-  title: "Mindustry Calculator",
-  description: "The ultimate production calculator for Mindustry. Optimize your factory ratios, calculate power consumption, and eliminate bottlenecks for Serpulo and Erekir.",
+  title: "Mindustry SCADA",
+  description:
+    "Production calculator and flowchart planner for Mindustry (Serpulo & Erekir): exact building ratios, power generation, belts, boosters and ground affinities.",
   keywords: [
     "mindustry ratio", 
-    "mindustry calculator", 
+    "mindustry calculator",
+    "mindustry scada",
     "factory optimizer", 
     "mindustry production chain", 
     "serpulo ratios", 
     "erekir calculator", 
     "mindustry schematic helper"
   ],
-  authors: [{ name: "Duyrep" }],
+  // Original project by Duyrep (github.com/Duyrep/mindustry-calculator).
+  authors: [{ name: "Duyrep" }, { name: "Turboi" }],
   openGraph: {
-    title: "Mindustry Calculator",
-    description: "Calculate perfect ratios for Mindustry factories. Maximize your resource output and solve bottlenecks instantly.",
-    url: "https://mindustry-calculator.vercel.app",
-    siteName: "Mindustry Calculator",
+    title: "Mindustry SCADA",
+    description: "Production calculator and flowchart planner for Mindustry (Serpulo & Erekir): exact building ratios, power generation, belts, boosters and ground affinities.",
+    siteName: "Mindustry SCADA",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Mindustry Calculator Preview",
+        alt: "Mindustry SCADA Preview",
       },
     ],
     locale: "en_US",
@@ -38,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mindustry Calculator",
-    description: "Perfect ratios for all Mindustry resources and factories.",
+    title: "Mindustry SCADA",
+    description: "Production calculator and flowchart planner for Mindustry (Serpulo & Erekir): exact building ratios, power generation, belts, boosters and ground affinities.",
     images: ["/og-image.png"],
   },
   robots: {
